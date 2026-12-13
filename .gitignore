@@ -1,0 +1,4 @@
+/storage/originals/*
+!/storage/originals/.gitkeep
+/storage/thumbs/*
+!/storage/thumbs/.gitkeep
